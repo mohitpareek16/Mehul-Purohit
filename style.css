@@ -241,12 +241,12 @@ html.has-cur .cur{display:block}
 /* 3D award ring */
 .world{position:relative;height:clamp(440px,60vw,620px);perspective:1500px;overflow:hidden;touch-action:pan-y;margin-inline:calc(-1*var(--pad))}
 .ring{position:absolute;left:50%;top:50%;width:var(--cw);height:var(--ch);margin:calc(var(--ch)/-2) 0 0 calc(var(--cw)/-2);transform-style:preserve-3d}
-.rc{position:absolute;inset:0;transform:rotateY(calc(var(--i)*30deg)) translateZ(var(--R));display:flex;flex-direction:column;gap:10px}
+.rc{position:absolute;inset:0;transform:rotateY(calc(var(--i)*360deg/var(--n,12))) translateZ(var(--R));display:flex;flex-direction:column;gap:10px}
 .rc .slot{flex:1;min-height:0}
 .rc h3{font-size:20px;line-height:.95;letter-spacing:-.03em}
 .rc p{margin:0;font-size:11px;color:var(--mute);line-height:1.3}
-.world{--cw:230px;--ch:340px;--R:450px}
-@media(max-width:700px){.world{--cw:150px;--ch:240px;--R:290px}.rc h3{font-size:16px}}
+.world{--cw:230px;--ch:340px;--R:490px}
+@media(max-width:700px){.world{--cw:150px;--ch:240px;--R:315px}.rc h3{font-size:16px}}
 
 /* giants (sheet) */
 .glist{border-top:1px solid var(--line-l)}
